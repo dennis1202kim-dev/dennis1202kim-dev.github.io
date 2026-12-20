@@ -2,14 +2,57 @@ window.publications = {
   "sciTotal": 55,
   "selected": [
     {
+      "title": "Effect of Additive Elements and Content on Thermodynamic Solidification Pathway and Cast Fluidity of TiAl alloys",
+      "journal": "Korean Journal of Metals and Materials",
+      "year": 2026,
+      "doi": "10.3365/KJMM.2026.64.10.882",
+      "summary": "The developed alloy filled 540 mm of the spiral mold, compared with 325 mm for commercial 4822. A separately prepared and homogenized specimen of the developed alloy exhibited a yield strength of 313 MPa at 1,000°C.",
+      "details": "64(10), 882–895",
+      "role": "Co-author",
+      "repository": "https://kjmm.org/kjmm/XmlViewer/f456535",
+      "titleKo": "첨가 원소 종류 및 함량에 따른 TiAl 합금의 열역학적 응고 경로와 주조 유동성",
+      "summaryKo": "응고 경로와 합금원소의 영향을 분석하여 상용 4822 대비 스파이럴 충전 길이를 66.2% 높였으며, 별도로 제조·균질화한 동일 합금계 인장시편에서 1,000°C 항복강도 313 MPa를 확인함.",
+      "month": "10",
+      "category": "domestic",
+      "index": "SCIE",
+      "theme": "CASTING / 주조",
+      "authors": "Kwangsu Choi; Hyunseok Yang; Woo-Chul Jung; Seong-Woong Kim; Chae-won Kim; Man-Sik Kong",
+      "source": "https://kjmm.org/kjmm/XmlViewer/f456535"
+    },
+    {
       "title": "Formation of a bi-directional α₂/γ lamellar microstructure through crystallographic texture control in a γ-TiAl alloy fabricated by laser powder bed fusion",
       "journal": "Journal of Materials Research and Technology",
       "year": 2026,
       "doi": "10.1016/j.jmrt.2026.03.273",
-      "summary": "Crystallographic texture control produced lamellae aligned in two directions.",
+      "summary": "Texture engineering in LPBF and subsequent phase transformation enabled lamellae oriented in two distinct directions.",
       "details": "42, 2625–2637",
       "role": "Corresponding author",
-      "repository": "https://kumoh.scholarworks.kr/item/23f1aafe-48c0-4367-9dc1-4692bcb59355"
+      "repository": "https://kumoh.scholarworks.kr/item/23f1aafe-48c0-4367-9dc1-4692bcb59355",
+      "titleKo": "레이저 분말베드융합 TiAl 합금의 결정학적 집합조직 제어를 통한 이방향 α₂/γ 라멜라 조직 형성",
+      "summaryKo": "LPBF 적층 과정에서 두 방향의 결정학적 집합조직을 형성하고 상변태를 활용하여 이방향 라멜라 조직 제어 가능성을 제시함.",
+      "month": "05–06",
+      "category": "international",
+      "index": "SCIE",
+      "theme": "LPBF / 적층제조",
+      "authors": "Sung-Hyun Park; Ozkan Gokcekaya; Kazuhisa Sato; Ji-Sung Park; Chae-Won Kim; Myung-Hoon Oh; Seong-Woong Kim; Takayoshi Nakano",
+      "source": "https://www.sciencedirect.com/science/article/pii/S2238785426007659"
+    },
+    {
+      "title": "Architecting a novel duplex microstructure in hot-extruded TiAl alloy and unveiling its deformation behavior",
+      "journal": "Journal of Alloys and Compounds",
+      "year": 2026,
+      "doi": "10.1016/j.jallcom.2026.186160",
+      "summary": "Adding dual-phase grains increased total fracture elongation at room temperature from 1.4% to 2.2%, with a tensile strength reduction of about 20 MPa. Tensile strengths at 800°C and 900°C were 748 and 595 MPa, respectively.",
+      "details": "1052, 186160",
+      "role": "Co-author",
+      "titleKo": "열간압출 TiAl 합금의 새로운 듀플렉스 미세조직 설계 및 변형거동 규명",
+      "summaryKo": "라멜라 콜로니와 α₂/γ 두 상으로 구성된 결정립을 활용해 상온 총 파단연신율을 1.4%에서 2.2%로 향상시킴. 상온 인장강도 감소는 약 20 MPa이며, 800°C와 900°C에서 각각 748 MPa와 595 MPa의 인장강도를 보고함.",
+      "month": "01",
+      "category": "international",
+      "index": "SCIE",
+      "theme": "EXTRUSION / 열간압출",
+      "authors": "Guang Yang; Ruobing Li; Yonghao Yu; XiaoXiao Yang; Yang Sun; Liang Cheng; Wenjie Song; Seong-Woong Kim",
+      "source": "https://www.sciencedirect.com/science/article/abs/pii/S0925838826002288"
     },
     {
       "title": "Effect of forging routes on the microstructure and mechanical properties of newly-developed Ti-44Al-5.5Nb-0.5W-0.5Cr-0.3Si-0.1C alloys",
@@ -65,5 +108,67 @@ window.publications = {
       "details": "60, 2959",
       "role": "First author"
     }
-  ]
+  ],
+  "verified2026": {
+    "asOf": "2026-12-20",
+    "complete": false,
+    "internationalSCIE": 2,
+    "domesticSCIE": 1,
+    "totalSCIE": 3,
+    "papers": [
+      {
+        "title": "Effect of Additive Elements and Content on Thermodynamic Solidification Pathway and Cast Fluidity of TiAl alloys",
+        "journal": "Korean Journal of Metals and Materials",
+        "year": 2026,
+        "doi": "10.3365/KJMM.2026.64.10.882",
+        "summary": "The developed alloy filled 540 mm of the spiral mold, compared with 325 mm for commercial 4822. A separately prepared and homogenized specimen of the developed alloy exhibited a yield strength of 313 MPa at 1,000°C.",
+        "details": "64(10), 882–895",
+        "role": "Co-author",
+        "repository": "https://kjmm.org/kjmm/XmlViewer/f456535",
+        "titleKo": "첨가 원소 종류 및 함량에 따른 TiAl 합금의 열역학적 응고 경로와 주조 유동성",
+        "summaryKo": "응고 경로와 합금원소의 영향을 분석하여 상용 4822 대비 스파이럴 충전 길이를 66.2% 높였으며, 별도로 제조·균질화한 동일 합금계 인장시편에서 1,000°C 항복강도 313 MPa를 확인함.",
+        "month": "10",
+        "category": "domestic",
+        "index": "SCIE",
+        "theme": "CASTING / 주조",
+        "authors": "Kwangsu Choi; Hyunseok Yang; Woo-Chul Jung; Seong-Woong Kim; Chae-won Kim; Man-Sik Kong",
+        "source": "https://kjmm.org/kjmm/XmlViewer/f456535"
+      },
+      {
+        "title": "Formation of a bi-directional α₂/γ lamellar microstructure through crystallographic texture control in a γ-TiAl alloy fabricated by laser powder bed fusion",
+        "journal": "Journal of Materials Research and Technology",
+        "year": 2026,
+        "doi": "10.1016/j.jmrt.2026.03.273",
+        "summary": "Texture engineering in LPBF and subsequent phase transformation enabled lamellae oriented in two distinct directions.",
+        "details": "42, 2625–2637",
+        "role": "Corresponding author",
+        "repository": "https://kumoh.scholarworks.kr/item/23f1aafe-48c0-4367-9dc1-4692bcb59355",
+        "titleKo": "레이저 분말베드융합 TiAl 합금의 결정학적 집합조직 제어를 통한 이방향 α₂/γ 라멜라 조직 형성",
+        "summaryKo": "LPBF 적층 과정에서 두 방향의 결정학적 집합조직을 형성하고 상변태를 활용하여 이방향 라멜라 조직 제어 가능성을 제시함.",
+        "month": "05–06",
+        "category": "international",
+        "index": "SCIE",
+        "theme": "LPBF / 적층제조",
+        "authors": "Sung-Hyun Park; Ozkan Gokcekaya; Kazuhisa Sato; Ji-Sung Park; Chae-Won Kim; Myung-Hoon Oh; Seong-Woong Kim; Takayoshi Nakano",
+        "source": "https://www.sciencedirect.com/science/article/pii/S2238785426007659"
+      },
+      {
+        "title": "Architecting a novel duplex microstructure in hot-extruded TiAl alloy and unveiling its deformation behavior",
+        "journal": "Journal of Alloys and Compounds",
+        "year": 2026,
+        "doi": "10.1016/j.jallcom.2026.186160",
+        "summary": "Adding dual-phase grains increased total fracture elongation at room temperature from 1.4% to 2.2%, with a tensile strength reduction of about 20 MPa. Tensile strengths at 800°C and 900°C were 748 and 595 MPa, respectively.",
+        "details": "1052, 186160",
+        "role": "Co-author",
+        "titleKo": "열간압출 TiAl 합금의 새로운 듀플렉스 미세조직 설계 및 변형거동 규명",
+        "summaryKo": "라멜라 콜로니와 α₂/γ 두 상으로 구성된 결정립을 활용해 상온 총 파단연신율을 1.4%에서 2.2%로 향상시킴. 상온 인장강도 감소는 약 20 MPa이며, 800°C와 900°C에서 각각 748 MPa와 595 MPa의 인장강도를 보고함.",
+        "month": "01",
+        "category": "international",
+        "index": "SCIE",
+        "theme": "EXTRUSION / 열간압출",
+        "authors": "Guang Yang; Ruobing Li; Yonghao Yu; XiaoXiao Yang; Yang Sun; Liang Cheng; Wenjie Song; Seong-Woong Kim",
+        "source": "https://www.sciencedirect.com/science/article/abs/pii/S0925838826002288"
+      }
+    ]
+  }
 };
